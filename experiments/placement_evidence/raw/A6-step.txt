@@ -1,0 +1,28 @@
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0140 s (1.6M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.2089 µs 3.2436 µs 3.2804 µs]
+Found 16 outliers among 100 measurements (16.00%)
+  9 (9.00%) high mild
+  7 (7.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0078 s (495k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [10.419 µs 10.622 µs 10.860 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  5 (5.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.2384 s (10k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [521.80 µs 526.14 µs 530.41 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) high mild
+  3 (3.00%) high severe
